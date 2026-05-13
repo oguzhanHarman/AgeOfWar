@@ -29,6 +29,7 @@ public class EnemySpawner : MonoBehaviour
         }
     }
 
+    // Yapay Zeka Mantığı: Seçilen zorluk seviyesine göre asker üretim bekleme süreleri dinamik olarak değişir
     void SetNextSpawnTime()
     {
         if (GameManager.Instance != null)

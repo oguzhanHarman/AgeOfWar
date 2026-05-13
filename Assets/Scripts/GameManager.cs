@@ -449,6 +449,7 @@ public class GameManager : MonoBehaviour
         }
     }
 
+    // ÖNEMLİ MEKANİK: Meteor Yağmuru Co-routine Yapısı
     IEnumerator SpawnMeteorShower()
     {
         // 20 tane rastgele küçük meteor düşür (5 saniye)
@@ -470,7 +471,7 @@ public class GameManager : MonoBehaviour
             yield return new WaitForSeconds(0.25f);
         }
 
-        // Tüm düşmanlara hasar ver
+        // DERSTE ANLATILACAK BİLGİ: FindObjectsOfType ile tüm birimleri çekip düşmana hasar verme
         Unit[] allUnits = FindObjectsOfType<Unit>();
         foreach (Unit u in allUnits)
         {
